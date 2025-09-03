@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.READ_EXTERNAL_STORAGE" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@mipmap/ic_launcher"
+        android:label="@string/app_name"
+        android:roundIcon="@mipmap/ic_launcher_round"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.AppDocSach"
+        tools:targetApi="31">
+        <activity
+            android:name=".Trang_Chu_Admin.QuanLyNguoiDung"
+            android:exported="false" />
+        <activity
+            android:name=".Trang_Chu_Admin.SuaDuLieuNguoiDung"
+            android:exported="false" />
+        <activity
+            android:name=".Trang_Chu_Admin.ChiTietNguoiDungActivity"
+            android:exported="false" />
+        <activity
+            android:name=".Trang_Chu_Admin.ListViewQuanLyNguoiDung"
+            android:exported="false" />
+        <activity
+            android:name=".Informartion.Information_User"
+            android:exported="false" />
+        <activity
+            android:name=".Informartion.Edit_Information"
+            android:exported="false" />
+        <activity
+            android:name=".Noi_Dung_Sach"
+            android:exported="false" />
+        <activity
+            android:name=".Danh_Sach_Yeu_Thich"
+            android:exported="false" />
+        <activity
+            android:name=".Trang_Chu_Sach"
+            android:exported="false" />
+        <activity
+            android:name=".Trang_Chu.Trang_Chu"
+            android:exported="false" />
+        <activity
+            android:name=".Trang_Chu_Admin.Trang_Chu_Admin"
+            android:exported="false" />
+        <activity
+            android:name=".Dang_Nhap.Dang_Ky"
+            android:exported="false" />
+        <activity
+            android:name=".Trang_Quan_Ly_Sach.Trang_Chu_Quan_Ly_Sach"
+            android:exported="false" />
+        <activity
+            android:name=".Trang_Quan_Ly_Sach.Sua_Sach"
+            android:exported="false" />
+        <activity
+            android:name=".Trang_Quan_Ly_Sach.Them_Sach"
+            android:exported="false" />
+        <activity
+            android:name=".Dang_Nhap.Dang_Nhap"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <meta-data
+            android:name="preloaded_fonts"
+            android:resource="@array/preloaded_fonts" />
+    </application>
+
+</manifest>

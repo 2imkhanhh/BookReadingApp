@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:padding="10dp"
+    tools:context=".Trang_Chu_Admin.ListViewQuanLyNguoiDung">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+
+        <!-- Hiển thị tên người dùng -->
+        <TextView
+            android:id="@+id/tvUsername"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:fontFamily="@font/alike"
+            android:text="Tên người dùng"
+            android:textColor="#a0522d"
+            android:textSize="22sp"
+            android:maxLines="2"
+            android:scrollHorizontally="false" />
+
+        <!-- Xem thông tin người dùng -->
+        <Button
+            android:id="@+id/btnView"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="5dp"
+            android:backgroundTint="#a0522d"
+            android:drawableLeft="@mipmap/icon_thong_tin"
+            android:drawablePadding="2dp"
+            android:fontFamily="@font/alatsi"
+            android:gravity="center"
+            android:padding="3dp"
+            android:text="Xem"
+            android:textColor="@color/buttonTextColor"
+            android:textSize="18sp" />
+
+        <!-- Sửa thông tin người dùng -->
+        <Button
+            android:id="@+id/btnEdit"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginEnd="5dp"
+            android:backgroundTint="#a0522d"
+            android:drawableLeft="@mipmap/icon_edit"
+            android:drawablePadding="2dp"
+            android:fontFamily="@font/alatsi"
+            android:gravity="center"
+            android:padding="3dp"
+            android:text="Sửa"
+            android:textColor="@color/buttonTextColor"
+            android:textSize="18sp" />
+
+        <!-- Xoá người dùng -->
+        <Button
+            android:id="@+id/btnDelete"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:backgroundTint="#a0522d"
+            android:drawableLeft="@mipmap/icon_delete"
+            android:drawablePadding="2dp"
+            android:fontFamily="@font/alatsi"
+            android:gravity="center"
+            android:padding="3dp"
+            android:text="Xoá"
+            android:textColor="@color/buttonTextColor"
+            android:textSize="18sp" />
+    </LinearLayout>
+
+</LinearLayout>
